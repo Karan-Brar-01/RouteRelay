@@ -2,7 +2,7 @@
 
 A peer-to-peer delivery marketplace connecting buyers with travellers who can collect items along an existing journey. The project uses Next.js Server Actions, Supabase authentication, PostgreSQL/PostGIS, and a QR delivery-verification flow.
 
-**Repository name:** `EasyBuy`; application/package name: **RouteRelay**. Payments and escrow are **simulated database state and ledger entries**. There is no payment gateway, real fund custody, or PayPal integration. No live deployment URL is currently documented.
+Payments and escrow are **simulated database state and ledger entries**. There is no payment gateway, real fund custody, or PayPal integration. No live deployment URL is currently documented.
 
 ## Architecture
 
